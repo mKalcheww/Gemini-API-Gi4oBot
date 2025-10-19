@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Gi4oBot</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="light-theme">
+  <div class="app-container">
+    <header>
+      <h1>Gi4oBot</h1>
+      <button id="theme-toggle" aria-label="Toggle theme">🔆</button>
+    </header>
+    <main>
+      <div id="chat-container" class="tab-content active" data-tab="chat">
+      </div>
+      <div id="think-container" class="tab-content" data-tab="think" style="display: none;">
+        <p>Think Mode: Processing with step-by-step reasoning...</p>
+      </div>
+      <div id="deepsearch-container" class="tab-content" data-tab="deepsearch" style="display: none;">
+        <p>DeepSearch: Searching the web for insights...</p>
+      </div>
+    </main>
+    <div class="input-container">
+      <form id="chat-form">
+        <input type="text" id="prompt" placeholder="Chat with Gi4oBot...">
+        <button type="submit" aria-label="Send message">➤</button>
+      </form>
+      <div class="tab-bar">
+        <button class="tab active" data-tab="chat">Chat</button>
+        <button class="tab" data-tab="think">Think Mode</button>
+        <button class="tab" data-tab="deepsearch">DeepSearch</button>
+        <button id="reset-chat" class="tab">Reset Chat</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
